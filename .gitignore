@@ -47,3 +47,7 @@ test_*
 /lib
 .idea/
 .python-version
+# Track regression tests
+!tests/test_*.py
+/build/
+/dist/
